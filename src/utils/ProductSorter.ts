@@ -1,0 +1,1 @@
+function sortByName(name: string) {}
