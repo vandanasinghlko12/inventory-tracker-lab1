@@ -1,6 +1,7 @@
-import { PhysicalProduct } from './models/PhysicalProduct.js';
-import { DigitalProduct } from './models/DigitalProduct.js';
+import { PhysicalProduct } from "./models/PhysicalProduct.js";
+import { DigitalProduct } from "./models/DigitalProduct.js";
 import { calculateTax } from "./utils/taxCalculator.js";
+import { sortByName } from "./utils/ProductSorter.js";
 const laptop = new PhysicalProduct("PHY001", "HP", 1000, 2.5, 10);
 const EBook = new DigitalProduct("DIG001", "TypeScript", 200, 0, 2);
 console.log("OriginalPrice:", laptop.price);
@@ -12,4 +13,9 @@ for (const product of arr) {
     const finalPrice = calculateTax(product);
     console.log("Final Price:", finalPrice);
 }
+console.log("original :", arr);
+console.log("sorted:", sortByName);
+console.log("Quantity 3:", laptop.bulkDiscount(3));
+console.log("Quantity 5:", laptop.bulkDiscount(5));
+console.log("Quantity 10:", laptop.bulkDiscount(10));
 //# sourceMappingURL=main.js.map

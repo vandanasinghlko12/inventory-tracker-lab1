@@ -5,5 +5,6 @@ export declare class PhysicalProduct extends Product {
     getPriceWithTax(): number;
     get getWeight(): string;
     applyDiscount(discountPercentage: number): number;
+    bulkDiscount(quantity: number): number;
 }
 //# sourceMappingURL=PhysicalProduct.d.ts.map

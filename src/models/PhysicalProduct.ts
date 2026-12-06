@@ -28,4 +28,14 @@ export class PhysicalProduct extends Product {
     const discount = this.price * (discountPercentage / 100);
     return this.price - discount;
   }
+
+  bulkDiscount(quantity: number): number {
+    if (quantity >= 10) {
+      return this.applyDiscount(15);
+    } else if (quantity >= 5) {
+      return this.applyDiscount(10);
+    } else {
+      return this.price;
+    }
+  }
 }
